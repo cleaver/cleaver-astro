@@ -31,3 +31,6 @@ old-content/
 # /rules
 /snapshots
 /storage
+
+# this thing
+/.aws/
