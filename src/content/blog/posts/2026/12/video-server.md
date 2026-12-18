@@ -17,7 +17,7 @@ heroCaption: >-
   CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/).
 ---
 
-_Hero photo: [Infinity Mirror Effect](https://commons.wikimedia.org/wiki/File:Infinity_Mirror_Effect.jpg) by Elsamuko, licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)._
+_Photo credit: [Infinity Mirror Effect](https://commons.wikimedia.org/wiki/File:Infinity_Mirror_Effect.jpg) by Elsamuko, licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)._
 
 If you listen to the noise coming off the internet these days, you've probably heard "SaaS is dead". When you see a [free open-source Slack clone](https://github.com/NYLLON-SOFTWARE/ember) that will run on Cloudflare workers, it's easy to believe the funeral is imminent.
 
