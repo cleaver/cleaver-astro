@@ -23,7 +23,7 @@ If you listen to the noise coming off the internet these days, you've probably h
 
 <!-- more -->
 
-I organize an online monthly Elixir meetup and I was paying for a fairly expensive Google Workspace service to host and record the video conference. It worked, but it's a lot to pay for one night a week.
+I organize an online monthly Elixir meetup and I was paying for a fairly expensive Google Workspace service to host and record the video conference. It worked, but it's a lot to pay for one night a month.
 
 I thought about setting up a replacement using some of the [WebRTC in Elixir](https://elixir-webrtc.org/) tools that look interesting, but I discovered [Jitsi](https://jitsi.org/), a free open-source video conferencing software. It looks good, but running another VPS that is powerful enough for several participants would be a bit expensive considering that it would be used once a month.
 
